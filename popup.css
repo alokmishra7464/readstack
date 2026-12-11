@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 360px;
+    margin: 0;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    background: #f7f8f5;
+    color: #20352a;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header p {
+    margin: 5px 0 18px;
+    color: #788078;
+    font-size: 12px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-family: inherit;
+}
+
+#saveBtn {
+    width: 100%;
+    padding: 12px;
+    background: #244638;
+    color: white;
+    font-weight: 600;
+}
+
+#saveBtn:hover {
+    background: #183328;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.tabs {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    background: #e8ebe5;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.tabs button {
+    flex: 1;
+    background: transparent;
+    color: #64748b;
+}
+
+.tabs button.active {
+    background: white;
+    color: #244638;
+    font-weight: bold;
+}
+
+#pageList {
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.page-card {
+    background: white;
+    border: 1px solid #e1e5df;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.page-card a {
+    display: block;
+    color: #20352a;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    margin: 8px 0 12px;
+}
+
+.page-card a:hover {
+    text-decoration: underline;
+}
+
+.page-card small {
+    color: #788078;
+    overflow-wrap: anywhere;
+}
+
+.page-card button {
+    background: #eef1ec;
+    color: #244638;
+    font-size: 11px;
+    margin-right: 6px;
+}
+
+.page-card .delete-btn {
+    color: #dc2626;
+    background: #fff1f1;
+}
+
+.empty {
+    text-align: center;
+    padding: 24px;
+    color: #788078;
+}
+
+footer {
+    text-align: center;
+    font-size: 11px;
+    color: #788078;
+    margin-top: 16px;
+}
